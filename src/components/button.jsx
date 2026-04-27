@@ -1,7 +1,7 @@
-const ButtonComponent = ()=>{
+const ButtonComponent = (props)=>{
     return (
         <button>
-            Premi qui!
+            {props.name}
         </button>
     )
 }
